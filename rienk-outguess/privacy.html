@@ -31,7 +31,7 @@
 
     <section id="privacy">
         <h2>Politique de Confidentialité</h2>
-        <p><em>Dernière mise à jour : 20 septembre 2026</em></p>
+        <p><em>Dernière mise à jour : 6 décembre 2026</em></p>
 
         <h3>1. Engagement de Confidentialité et Sécurité</h3>
         <p>L'application <strong>RienkOutGuess</strong> est pensée pour garantir une confidentialité absolue de vos communications stéganographiques. Vos images, vos messages secrets ainsi que les mots de passe de chiffrement utilisés restent exclusivement sous votre contrôle strict.</p>
@@ -41,25 +41,27 @@
         <ul>
             <li><strong>Encodage et Chiffrement :</strong> La conversion des fichiers (PNG, WebP, HEIC vers JPEG), la modification des coefficients DCT et l'insertion du message secret sont effectuées en mémoire locale sur votre téléphone.</li>
             <li><strong>Décodage :</strong> L'analyse des fichiers JPEG et l'extraction des messages cachés se font localement sans aucun envoi vers un serveur externe.</li>
-            <li><strong>Stockage des Secrets :</strong> Aucun message texte, image modifiée ou mot de passe n'est sauvegardé ou transmis sur des serveurs tiers ou vers l'éditeur.</li>
+            <li><strong>Stockage des Secrets :</strong> Aucun message texte, image modifiée ou mot de passe n'est sauvegardé ou transmis sur des serveurs tiers ou vers l'éditeur. La connexion Internet de l'application sert uniquement à l'affichage des publicités (voir section 4).</li>
         </ul>
 
         <h3>3. Traitement des Images et Contraintes Techniques</h3>
         <p>Pour assurer le bon fonctionnement de l'algorithme d'Outguess :</p>
         <ul>
-            <li><strong>Formats supportés :</strong> Tout format d'image (JPEG, PNG, WebP, HEIC) importé pour encodage est converti en local au format JPEG avant insertion du message. Seuls les fichiers JPEG sont acceptés pour le décodage[cite: 1].</li>
-            <li><strong>Intégrité des Données :</strong> L'application n'applique aucune compression réseau sur vos images générées. Notez toutefois que l'envoi d'images modifiées via certaines applications de messagerie (ex: WhatsApp, Messenger) peut altérer les coefficients DCT et détruire le message[cite: 1]. Il est recommandé d'utiliser des canaux de transmission sans perte (email, fichier brut).</li>
+            <li><strong>Formats supportés :</strong> Tout format d'image (JPEG, PNG, WebP, HEIC) importé pour encodage est converti en local au format JPEG avant insertion du message. Seuls les fichiers JPEG sont acceptés pour le décodage.</li>
+            <li><strong>Intégrité des Données :</strong> L'application n'applique aucune compression réseau sur vos images générées. Notez toutefois que l'envoi d'images modifiées via certaines applications de messagerie (ex: WhatsApp, Messenger) peut altérer les coefficients DCT et détruire le message. Il est recommandé d'utiliser des canaux de transmission sans perte (email, fichier brut).</li>
         </ul>
 
         <h3>4. Services Tiers (Publicité & Analytics)</h3>
-        <p>Afin d'assurer une étanchéité complète lors du traitement de vos données confidentielles :</p>
+        <p>L'application est gratuite et financée par des annonces publicitaires diffusées par <strong>Google AdMob</strong>. Ce service fonctionne indépendamment du traitement stéganographique :</p>
         <ul>
-            <li><strong>Publicité :</strong> L'application ne contient aucun réseau publicitaire tiers (aucun SDK tel que Google AdMob).</li>
-            <li><strong>Télémétrie :</strong> Aucun outil de suivi comportemental ou d'analyse d'audience n'est intégré pour surveiller vos actions.</li>
+            <li><strong>Publicité :</strong> Pour afficher des annonces, Google AdMob peut collecter et traiter certaines données de votre appareil : identifiant publicitaire Android, adresse IP et localisation approximative qui en découle, informations sur l'appareil (modèle, version d'Android, langue), interactions avec les annonces et données de diagnostic. Ces données sont traitées par Google conformément à ses propres règles : <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Comment Google utilise les informations des sites et applications de ses partenaires</a>.</li>
+            <li><strong>Vos secrets restent privés :</strong> Vos images, vos messages et vos mots de passe ne sont <span class="highlight">jamais</span> transmis à Google AdMob ni à aucun autre tiers.</li>
+            <li><strong>Consentement :</strong> Dans l'Espace économique européen, au Royaume-Uni et en Suisse, un formulaire de consentement (Google User Messaging Platform) vous est présenté au premier lancement. Vous pouvez modifier vos choix à tout moment via <em>Paramètres › Gérer les préférences publicitaires</em>, et réinitialiser ou supprimer votre identifiant publicitaire dans les paramètres d'Android (<em>Paramètres › Confidentialité › Annonces</em>).</li>
+            <li><strong>Télémétrie :</strong> Aucun outil de suivi comportemental ou d'analyse d'audience de l'éditeur n'est intégré pour surveiller vos actions.</li>
         </ul>
 
         <h3>5. Responsabilité et Usage</h3>
-        <p>L'application fournit un outil technique basé sur un algorithme ouvert et historique[cite: 1]. L'utilisateur est seul responsable des images traitées, des messages encodés et de la conservation des mots de passe nécessaires au déchiffrement. L'éditeur ne peut être tenu responsable en cas d'impossibilité de décoder un message due à une recompression tierce ou à la perte d'un mot de passe[cite: 1].</p>
+        <p>L'application fournit un outil technique basé sur un algorithme ouvert et historique. L'utilisateur est seul responsable des images traitées, des messages encodés et de la conservation des mots de passe nécessaires au déchiffrement. L'éditeur ne peut être tenu responsable en cas d'impossibilité de décoder un message due à une recompression tierce ou à la perte d'un mot de passe.</p>
     </section>
 
     <footer class="footer">
